@@ -4,5 +4,7 @@ numpy
 scikit-learn
 matplotlib
 seaborn
+plotly
 sentence-transformers
-streamlit-speech-recognition
+fpdf
+streamlit-authenticator
